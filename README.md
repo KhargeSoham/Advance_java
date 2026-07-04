@@ -52,7 +52,7 @@ Advance_java/
 
 ## 👨‍💻 Author
 
-**Soham Kharge**
+**SOHAM KHARGE**
 
 ---
 
